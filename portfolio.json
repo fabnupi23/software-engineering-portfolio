@@ -1,0 +1,91 @@
+{
+  "owner": "fabnupi23",
+  "license": "mit",
+  "documents": ["README.md", "PORTFOLIO_INDEX.md", "GITHUB_REPOSITORIES.md", "ARCHITECTURE.md"],
+  "projects": [
+    {
+      "repo": "authforge",
+      "name": "AuthForge",
+      "category": "Backend and security",
+      "summary": "Authentication and authorization service: Argon2id, rotating refresh tokens with reuse detection, RBAC, rate limiting.",
+      "stack": ["Python", "FastAPI", "PostgreSQL", "Alembic", "Docker"]
+    },
+    {
+      "repo": "apiforge",
+      "name": "APIForge",
+      "category": "Backend and security",
+      "summary": "Document and file management API: versioning, magic-byte upload validation, sharing roles, OpenAPI 3.1.",
+      "stack": ["TypeScript", "Express 5", "Prisma", "PostgreSQL", "Docker"]
+    },
+    {
+      "repo": "api-sentinel",
+      "name": "API Sentinel",
+      "category": "Backend and security",
+      "summary": "Uptime and latency monitoring: SKIP LOCKED scheduling, socket-level SSRF guard, signed webhooks via outbox, live dashboard.",
+      "stack": ["Python", "FastAPI", "PostgreSQL", "Redis", "React", "Docker"]
+    },
+    {
+      "repo": "rag-document-assistant",
+      "name": "RAG Document Assistant",
+      "category": "Artificial intelligence",
+      "summary": "Chat with PDFs using local models: page-cited answers, calibrated refusal when nothing relevant is found.",
+      "stack": ["Python", "FastAPI", "Ollama", "LanceDB", "PostgreSQL", "Streamlit"]
+    },
+    {
+      "repo": "industrial-anomaly-detector",
+      "name": "Industrial Anomaly Detector",
+      "category": "Artificial intelligence",
+      "summary": "IoT sensor anomaly detection on SKAB: baselines vs. Isolation Forest vs. autoencoders, operator metrics, signed model bundles.",
+      "stack": ["Python", "PyTorch", "scikit-learn", "FastAPI", "Streamlit", "Docker"]
+    },
+    {
+      "repo": "vision-ai",
+      "name": "VisionAI",
+      "category": "Artificial intelligence",
+      "summary": "Satellite land-use classification on EuroSAT: leakage-controlled splits, calibrated confidence, ONNX serving.",
+      "stack": ["Python", "PyTorch", "OpenCV", "ONNX Runtime", "FastAPI", "Streamlit"]
+    },
+    {
+      "repo": "dataflow-engine",
+      "name": "DataFlow Engine",
+      "category": "Data engineering",
+      "summary": "Declarative YAML ETL/ELT pipelines with data quality gates, quarantine and idempotent PostgreSQL loads.",
+      "stack": ["Python", "pandas", "DuckDB", "PostgreSQL", "Pydantic", "Docker"]
+    },
+    {
+      "repo": "insight-bi",
+      "name": "InsightBI",
+      "category": "Data engineering",
+      "summary": "Business intelligence over 1M real retail rows: streaming ELT, star schema, metric layer, interactive dashboards.",
+      "stack": ["TypeScript", "Express 5", "PostgreSQL", "React", "Docker"]
+    },
+    {
+      "repo": "devflow",
+      "name": "DevFlow",
+      "category": "Full-stack",
+      "summary": "Project and task management with accessible Kanban drag and drop, roles and optimistic locking.",
+      "stack": ["TypeScript", "React", "Express 5", "PostgreSQL", "Playwright", "Docker"]
+    },
+    {
+      "repo": "commerce-x",
+      "name": "CommerceX",
+      "category": "Full-stack",
+      "summary": "E-commerce with race-free inventory, idempotent checkout and sandbox payments with signed webhooks.",
+      "stack": ["TypeScript", "React", "Express 5", "PostgreSQL", "Playwright", "Docker"]
+    },
+    {
+      "repo": "nexus-chat",
+      "name": "NexusChat",
+      "category": "Full-stack",
+      "summary": "Real-time messaging with ordered, exactly-once delivery, offline outbox and read receipts.",
+      "stack": ["TypeScript", "React", "Socket.IO", "PostgreSQL", "Playwright", "Docker"]
+    },
+    {
+      "repo": "edu-track",
+      "name": "EduTrack",
+      "category": "Full-stack",
+      "summary": "Academic management with an exact grading engine, concurrent gradebook editing and an append-only audit trail.",
+      "stack": ["TypeScript", "React", "Express 5", "PostgreSQL", "Playwright", "Docker"]
+    }
+  ]
+}
