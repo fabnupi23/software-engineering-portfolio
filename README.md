@@ -144,6 +144,16 @@ summary.
 [TFM](https://github.com/fabnupi23/TFM) is a Master's thesis project on IoT anomaly
 detection. It is still in progress and is kept outside this index.
 
+[VECTOR SPACE AI LAB](https://github.com/fabnupi23/VECTOR-SPACE-AI-LAB) is a separate,
+independent research initiative with its own repositories and publication workflow. It is
+not affiliated with NASA or any other organization. Its first project,
+[vector-space-data-engineering](https://github.com/fabnupi23/vector-space-data-engineering),
+is a tested, reproducible pipeline for the NASA C-MAPSS simulated turbofan dataset, with
+data contracts, lineage, engine and storage benchmarks, and a technical-report draft that
+is not peer reviewed. The research projects are kept outside this index because they
+follow a research workflow (experiments and manuscripts) rather than this Definition of
+Done.
+
 ## License
 
 [MIT](LICENSE) © 2026 Fabián Núñez

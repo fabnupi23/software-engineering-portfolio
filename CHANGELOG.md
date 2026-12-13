@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.0] - 2026-12-13
+
+### Added
+
+- Link to VECTOR SPACE AI LAB, a separate independent research initiative, and to its
+  first project (vector-space-data-engineering), under "Related work". Research projects
+  are not part of `portfolio.json` and are not checked by the verifier.
+
 ## [1.0.0] - 2026-12-11
 
 ### Added

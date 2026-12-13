@@ -20,3 +20,8 @@ Published repositories of the portfolio under [github.com/fabnupi23](https://git
 
 Related existing repository: [fabnupi23/TFM](https://github.com/fabnupi23/TFM): IoT anomaly
 detection (Master's thesis), refactored to portfolio standard; still in progress and kept outside the index.
+
+Related research initiative: [fabnupi23/VECTOR-SPACE-AI-LAB](https://github.com/fabnupi23/VECTOR-SPACE-AI-LAB)
+(independent; not affiliated with NASA or any other organization). First project:
+[fabnupi23/vector-space-data-engineering](https://github.com/fabnupi23/vector-space-data-engineering),
+v0.1.0, published 2026-12-13, kept outside the index.
